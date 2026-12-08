@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:title="@string/nav_home" />
+        <item
+            android:id="@+id/nav_quiz"
+            android:title="@string/nav_quiz" />
+        <item
+            android:id="@+id/nav_playlist"
+            android:title="@string/nav_playlist" />
+        <item
+            android:id="@+id/nav_exercicios"
+            android:title="@string/nav_exercicios" />
+        <item
+            android:id="@+id/nav_sobre"
+            android:title="@string/nav_sobre" />
+    </group>
+</menu>

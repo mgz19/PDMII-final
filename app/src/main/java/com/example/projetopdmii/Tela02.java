@@ -1,4 +1,4 @@
-package com.example.projetopdmii;
+ package com.example.projetopdmii;
 
 import android.annotation.SuppressLint;
 import android.media.MediaPlayer;
@@ -41,7 +41,7 @@ public class Tela02 extends AppCompatActivity implements MediaPlayer.OnCompletio
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_tela02);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.LinearPlaylist), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;

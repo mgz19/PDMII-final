@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">ProjetoPDMII</string>
+    <string name="navigation_drawer_open">Abrir menu de navegação</string>
+    <string name="navigation_drawer_close">Fechar menu de navegação</string>
+    <string name="nav_home">Home (Início)</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_playlist">Playlist de Músicas</string>
+    <string name="nav_exercicios">Exercícios Fitness</string>
+    <string name="nav_sobre">Sobre o Desenvolvedor</string>
 </resources>
